@@ -1,5 +1,5 @@
 Welcome to the app-testing-results wiki!
-##openthos 功能测试的测试 流程
+##openthos 功能测试的测试流程
 
 * [[安装新IMG|https://github.com/openthos/openthos/wiki/Installation-and-Running-Builds ]]
 * 安装完系统后需进行的设置

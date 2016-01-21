@@ -19,5 +19,6 @@ Welcome to the app-testing-results wiki!
 * 汇总各APP测试结果至app-list.md文件中。使其一目了解的看到测试结果
   * 当前版本测试结果始终放在最上面，方便查看。
   * 每版测试结果包含CPU，测试版本、各APP测试结果
+* 发现的问题提交到app-testing-results下的Issues,以便跟踪和解决
 
 
